@@ -42,7 +42,9 @@
         "assets/watermark.png",
         "src/image-uploader.js",
         "src/item-filler.js",
-        "content_scripts/description_paster.js"
+        "content_scripts/description_paster.js",
+        "ui/product-details-popup.html",
+        "ui/product-details-popup.css"
       ],
       "matches": ["<all_urls>"]
     }

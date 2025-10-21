@@ -46,6 +46,7 @@ const scrapeProductDetails = () => {
         height: '',
         weight: '',
         description: ''
+        
     };
 
     // --- Scrape Item Specifics from Amazon Product Details ---

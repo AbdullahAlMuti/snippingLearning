@@ -458,8 +458,7 @@ async function initializeEbayLister() {
         });
         
         // Check if SKU field exists on the page
-        const skuFieldExists = document.querySelector('input[name="customLabel"]') || 
-                              document.querySelector('label:contains("Custom label (SKU)")') ||
+        const skuFieldExists = document.querySelector('input[name="customLabel"]') ||
                               document.querySelector('input[id*="@TITLE"]');
         
         console.log("🔍 SKU field exists on page:", !!skuFieldExists);

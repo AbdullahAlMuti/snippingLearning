@@ -1,0 +1,84 @@
+.product-details-popup {
+  position: fixed;
+  top: 60px;
+  right: 24px;
+  width: 360px;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+  z-index: 99999;
+}
+
+.product-details-popup.dragging {
+  opacity: 0.95;
+  cursor: move;
+}
+
+.popup-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  background: #f7f7f7;
+  border-bottom: 1px solid #e0e0e0;
+  user-select: none;
+}
+
+.popup-header .title {
+  font-weight: 600;
+  color: #333;
+}
+
+.popup-header .actions { display: flex; gap: 6px; }
+
+.popup-btn {
+  border: 1px solid #d0d0d0;
+  background: #fff;
+  color: #333;
+  border-radius: 4px;
+  padding: 4px 8px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.popup-btn.primary { background: #1a73e8; color: #fff; border-color: #1a73e8; }
+.popup-btn.danger { background: #dc3545; color: #fff; border-color: #dc3545; }
+
+.popup-body {
+  padding: 12px;
+  max-height: 60vh;
+  overflow: auto;
+}
+
+.detail-row {
+  display: grid;
+  grid-template-columns: 90px 1fr auto;
+  gap: 8px;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px dashed #eee;
+}
+
+.detail-row:last-child { border-bottom: none; }
+
+.label { color: #666; font-weight: 600; font-size: 12px; }
+.value { color: #222; font-size: 12px; }
+
+.copy-btn {
+  border: 1px solid #d0d0d0;
+  background: #f8f9fa;
+  color: #333;
+  border-radius: 4px;
+  padding: 4px 8px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.value.updated {
+  background: #e8f5e9;
+  transition: background 0.6s ease;
+}
+
+.copy-btn.copied { background: #28a745; color: #fff; border-color: #28a745; }
+

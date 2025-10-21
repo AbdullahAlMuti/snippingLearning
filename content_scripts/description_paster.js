@@ -147,13 +147,7 @@ async function clickSendButton() {
         '.post-button',
         '#send-button',
         '#submit-button',
-        '#go-button',
-        'button:contains("Send")',
-        'button:contains("Submit")',
-        'button:contains("Go")',
-        'button:contains("Post")',
-        'button:contains("Publish")',
-        'button:contains("Share")'
+        '#go-button'
     ];
     
     let sendButton = null;
